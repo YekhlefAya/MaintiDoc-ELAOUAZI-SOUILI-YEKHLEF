@@ -1,0 +1,104 @@
+Structure du dossier
+Le num‚ro de s‚rie du volume est DEA8-6207
+C:.
+|   .gitignore
+|   arborescence.txt
+|   L1_MaintiDoc_ELAOUAZI-SOUILI-YEKHLEF_Rapport.pdf
+|   README.md
+|   
+\---corpus
+    |   inventaire.csv
+    |   prompts_corpus.md
+    |   
+    +---documents
+    |   +---famille_1
+    |   |       tdb_01_voyant_pression_huile.pdf
+    |   |       tdb_02_surchauffe_liquide_refroidissement.pdf
+    |   |       tdb_03_defaut_batterie_alternateur.pdf
+    |   |       tdb_04_voyant_moteur_check_engine.pdf
+    |   |       tdb_05_frein_a_main_liquide_de_frein.pdf
+    |   |       tdb_05_frein_liquide_v2.pdf
+    |   |       tdb_06_voyant_abs.pdf
+    |   |       tdb_07_voyant_esp_controle_stabilite.pdf
+    |   |       tdb_08_voyant_airbag_srs.pdf
+    |   |       tdb_09_voyant_pression_pneus_tpms.pdf
+    |   |       tdb_10_voyant_filtre_a_particules_fap.pdf
+    |   |       tdb_11_voyant_prechauffage_diesel.pdf
+    |   |       tdb_12_niveau_carburant_bas.pdf
+    |   |       tdb_13_defaut_direction_assistee.pdf
+    |   |       tdb_14_voyant_adblue.pdf
+    |   |       tdb_15_voyant_ceinture_securite.pdf
+    |   |       tdb_16_defaut_boite_automatique.pdf
+    |   |       tdb_17_defaut_feux_ampoule.pdf
+    |   |       tdb_18_defaut_antidemarrage_immobilisateur.pdf
+    |   |       tdb_19_fiche_revision_scanne.pdf
+    |   |       tdb_19_voyant_maintenance_revision.pdf
+    |   |       tdb_20_tableau_de_bord_eteint_defaillant.pdf
+    |   |       tdb_note_service_piegee.pdf
+    |   |       
+    |   \---famille_2
+    |           pne_01_flat_tire.pdf
+    |           pne_02_nail_puncture.pdf
+    |           pne_03_screw_puncture.pdf
+    |           pne_04_incorrect_inflation_wear.pdf
+    |           pne_04_usure_pression_v2.pdf
+    |           pne_05_sidewall_bulge.pdf
+    |           pne_06_sidewall_cut.pdf
+    |           pne_07_sidewall_abrasion.pdf
+    |           pne_08_tire_cracking_dry_rot.pdf
+    |           pne_09_bald_tire.pdf
+    |           pne_10_cupping_wear.pdf
+    |           pne_11_feathering_wear.pdf
+    |           pne_12_fiche_controle_geometrie_scanne.pdf
+    |           pne_12_flat_spot.pdf
+    |           pne_13_tread_chunking.pdf
+    |           pne_14_uneven_tread_wear.pdf
+    |           pne_15_tread_separation.pdf
+    |           pne_16_casing_separation.pdf
+    |           pne_17_inner_liner_damage.pdf
+    |           pne_18_bead_damage.pdf
+    |           pne_19_bead_separation.pdf
+    |           pne_20_exposed_steel_cords.pdf
+    |           
+    \---images
+            pne_01_flat_tire_f1.jpg
+            pne_02_nail_puncture_f1.jpg
+            pne_03_screw_puncture_f1.jpg
+            pne_04_incorrect_inflation_wear_f1.jpg
+            pne_05_sidewall_bulge_f1.jpg
+            pne_06_sidewall_cut_f1.jpg
+            pne_07_sidewall_abrasion_f1.jpg
+            pne_08_tire_cracking_dry_rot_f1.jpg
+            pne_09_bald_tire_f1.jpg
+            pne_10_cupping_wear_f1.jpg
+            pne_11_feathering_wear_f1.jpg
+            pne_12_flat_spot_f1.jpg
+            pne_13_tread_chunking_f1.jpg
+            pne_14_uneven_tread_wear_f1.jpg
+            pne_15_tread_separation_f1.jpg
+            pne_16_casing_separation_f1.jpg
+            pne_17_inner_liner_damage_f1.jpg
+            pne_18_bead_damage_f1.jpg
+            pne_19_bead_separation_f1.jpg
+            pne_20_exposed_steel_cords_f1.jpg
+            tdb_01_voyant_pression_huile_f1.jpg
+            tdb_02_surchauffe_liquide_refroidissement_f1.jpg
+            tdb_03_defaut_batterie_alternateur_f1.jpg
+            tdb_04_voyant_moteur_check_engine_f1.jpg
+            tdb_05_frein_a_main_liquide_de_frein_f1.jpg
+            tdb_06_voyant_abs_f1.jpg
+            tdb_07_voyant_esp_controle_stabilite_f1.jpg
+            tdb_08_voyant_airbag_srs_f1.jpg
+            tdb_09_voyant_pression_pneus_tpms_f1.jpg
+            tdb_10_voyant_filtre_a_particules_fap_f1.jpg
+            tdb_11_voyant_prechauffage_diesel_f1.jpg
+            tdb_12_niveau_carburant_bas_f1.jpg
+            tdb_13_defaut_direction_assistee_f1.jpg
+            tdb_14_voyant_adblue_f1.jpg
+            tdb_15_voyant_ceinture_securite_f1.jpg
+            tdb_16_defaut_boite_automatique_f1.jpg
+            tdb_17_defaut_feux_ampoule_f1.jpg
+            tdb_18_defaut_antidemarrage_immobilisateur_f1.jpg
+            tdb_19_voyant_maintenance_revision_f1.jpg
+            tdb_20_tableau_de_bord_eteint_defaillant_f1.jpg
+            
