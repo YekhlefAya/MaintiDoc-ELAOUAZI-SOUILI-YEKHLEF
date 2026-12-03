@@ -1,0 +1,20 @@
+utilisateurs:
+  tech_tdb:
+    nom: "Karim BENALI"
+    role: "Technicien Tableaux de bord"
+    groupes:
+      - "techniciens_tdb"
+
+  tech_pneus:
+    nom: "Sara MANSOURI"
+    role: "Technicienne Pneumatiques"
+    groupes:
+      - "techniciens_pneumatiques"
+
+  resp_atelier:
+    nom: "Youssef ELAMRANI"
+    role: "Responsable d'atelier"
+    groupes:
+      - "responsables"
+      - "techniciens_tdb"
+      - "techniciens_pneumatiques"

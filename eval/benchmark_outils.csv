@@ -1,0 +1,7 @@
+composant,option,qualite,temps,memoire,licence,decision
+OCR local,RapidOCR (ONNXRuntime 1.4.4),1940 car. extraits sur les 2 PDF scannés (valeurs et tampons lisibles),20.16 s (2 PDF),380 Mo RAM,Apache 2.0,Retenu
+OCR local,Windows.Media.Ocr (fr-FR),1288 car. extraits (bruit sur tableaux et unités),4.69 s (2 PDF),120 Mo RAM,WinRT Local,Écarté
+Embeddings texte,paraphrase-multilingual-MiniLM-L12-v2,Recall@5=0.667 (12/18) seul et 0.778 (14/18) en multimodal,55.32 s indexation corpus,480 Mo disque / 650 Mo RAM,Apache 2.0,Retenu (contrainte CPU/8Go RAM)
+Embeddings texte,BAAI/bge-m3 (cahier des charges),Non exécutable sur cette machine (1.0 Go RAM libre insuffisant),N/A,2.27 Go poids / >3.5 Go RAM,MIT,Écarté (contrainte matérielle)
+Encodeur texte-image,clip-ViT-B-32-multilingual-v1,8/18 figures attendues dans Top-5 sur requêtes FR,4.45 s (18 requêtes),540 Mo RAM,Apache 2.0,Retenu (multilingue FR)
+Encodeur texte-image,clip-ViT-B-32 (OpenAI CLIP),10/18 figures attendues dans Top-5 (mots-clés techniques EN/codes),5.89 s (18 requêtes),607 Mo RAM,MIT,Écarté (monolingue EN)

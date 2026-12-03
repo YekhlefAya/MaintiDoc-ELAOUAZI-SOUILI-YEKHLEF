@@ -39,6 +39,8 @@ wheels/
 *.onnx
 *.safetensors
 qdrant_storage/
+data/
+resultats_pdf_tdb01/
 minio_data/
 postgres_data/
 

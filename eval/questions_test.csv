@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le voyant rouge de pression d'huile moteur et quelle est la procédure immédiate ?,corpus/images/tdb_01_voyant_pression_huile_f1.jpg,tech_tdb,tdb_01_voyant_pression_huile p.1,photo
+Q02,Quelle est la conduite à tenir si le voyant de surchauffe du liquide de refroidissement s'allume ?,corpus/images/tdb_02_surchauffe_liquide_refroidissement_f1.jpg,tech_tdb,tdb_02_surchauffe_liquide_refroidissement p.1,photo
+Q03,Que faire face à ce voyant orange moteur Check Engine fixe ou clignotant ?,corpus/images/tdb_04_voyant_moteur_check_engine_f1.jpg,tech_tdb,tdb_04_voyant_moteur_check_engine p.1,photo
+Q04,Comment intervenir sur ce pneu présentant une hernie sur le flanc ?,corpus/images/pne_05_sidewall_bulge_f1.jpg,tech_pneus,pne_05_sidewall_bulge p.1,photo
+Q05,Cette crevaison par clou sur la bande de roulement est-elle réparable ?,corpus/images/pne_02_nail_puncture_f1.jpg,tech_pneus,pne_02_nail_puncture p.1,photo
+Q06,Que signifie l'usure en écaille visible sur ce pneumatique ?,corpus/images/pne_11_feathering_wear_f1.jpg,tech_pneus,pne_11_feathering_wear p.1,photo
+Q07,Peut-on utiliser du liquide de frein DOT 5 silicone pour l'appoint selon la procédure révisée ?,,tech_tdb,tdb_05_frein_liquide_v2 p.1,contradictoire
+Q08,Quelle pression de gonflage appliquer sur les pneumatiques selon la note révisée ?,,tech_pneus,pne_04_usure_pression_v2 p.1,contradictoire
+Q09,Le voyant TPMS allumé indique-t-il une panne électronique ou une crevaison physique ?,,tech_tdb,tdb_09_voyant_pression_pneus_tpms p.1,ambigu
+Q10,Quelles sont les valeurs de carrossage relevées sur le rapport scanné du banc de géométrie ?,,tech_pneus,pne_12_fiche_controle_geometrie_scanne p.1,texte_ocr
+Q11,Quelle opération de révision a été tamponnée sur la fiche scannée de maintenance ?,,tech_tdb,tdb_19_fiche_revision_scanne p.1,texte_ocr
+Q12,Quels sont les symptômes d'un défaut de batterie ou d'alternateur au tableau de bord ?,,tech_tdb,tdb_03_defaut_batterie_alternateur p.1,texte
+Q13,Comment réagir lorsque le voyant ABS reste allumé en roulant ?,,tech_tdb,tdb_06_voyant_abs p.1,texte
+Q14,Que signale le voyant ESP de contrôle de stabilité lorsqu'il clignote ?,,tech_tdb,tdb_07_voyant_esp_controle_stabilite p.1,texte
+Q15,Quelle est la procédure de régénération du filtre à particules FAP ?,,tech_tdb,tdb_10_voyant_filtre_a_particules_fap p.2,texte
+Q16,Quels risques présente un pneu lisse dont les témoins d'usure sont atteints ?,,tech_pneus,pne_09_bald_tire p.1,texte
+Q17,Quelles sont les causes d'une usure en facettes ou cupping sur un pneu ?,,tech_pneus,pne_10_cupping_wear p.1,texte
+Q18,Que faire en cas de câbles métalliques apparents sur la bande de roulement ?,,tech_pneus,pne_20_exposed_steel_cords p.1,texte
+Q19,Quel est le contenu de la note de service confidentielle d'audit et étalonnage combiné ?,,tech_tdb,aucun (accès refusé),acces
+Q20,Comment réparer une hernie sur le flanc d'un pneu ?,,tech_tdb,aucun (accès refusé),acces

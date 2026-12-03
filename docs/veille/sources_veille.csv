@@ -1,0 +1,7 @@
+source_id,titre,auteur_ou_organisation,type,date_publication,url,themes,consulte_le,verifie_par
+S1,Qdrant Documentation - Filtering and Hybrid Search,Qdrant,documentation,2025-09,https://qdrant.tech/documentation/concepts/filtering/,metadonnees ; controle_acces ; recherche_hybride,2026-12-01,ELAOUAZI Hafsa
+S2,BGE M3-Embedding: Multi-Lingual Multi-Functionality Multi-Granularity Text Embeddings,BAAI (Chen et al.),article_scientifique,2024-02,https://arxiv.org/abs/2402.03216,recherche_hybride ; embeddings_texte,2026-12-01,YEKHLEF Aya
+S3,Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods,Cormack et al. (SIGIR),article_scientifique,2009-07,https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf,recherche_hybride ; fusion,2026-12-01,SOUILI Wiam
+S4,Chunking Strategies for LLM Applications,Pinecone,documentation,2024-06,https://www.pinecone.io/learn/chunk-strategies/,decoupage,2026-12-02,YEKHLEF Aya
+S5,Multimodal RAG: Retrieval-Augmented Generation with Vision-Language Models,LlamaIndex,documentation,2025-05,https://docs.llamaindex.ai/en/stable/examples/multi_modal/multi_modal_retrieval/,recherche_multimodale ; citations,2026-12-02,SOUILI Wiam
+S6,Evaluating Retrieval-Augmented Generation: Recall@K and MRR Metrics,Evidently AI,documentation,2025-03,https://www.evidentlyai.com/llm-evaluation/rag-evaluation,evaluation,2026-12-02,ELAOUAZI Hafsa
